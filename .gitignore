@@ -1,14 +1,15 @@
-venv/
+# Python
 __pycache__/
 *.pyc
-.env
+venv/
 
-# data besar
-*.csv
-*.xlsx
-
-# airflow logs
+# Airflow
 logs/
+airflow.db
 
-# db volume
-postgres-db-volume/
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
