@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# data besar
+*.csv
+*.xlsx
+
+# airflow logs
+logs/
+
+# db volume
+postgres-db-volume/

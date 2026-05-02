@@ -1,0 +1,5 @@
+apache-airflow==3.2.1
+beautifulsoup4==4.14.3
+pandas==3.0.2
+Requests==2.33.1
+SQLAlchemy==2.0.49
